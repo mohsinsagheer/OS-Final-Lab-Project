@@ -1,0 +1,16 @@
+Thread pools avoid repeated pthread_create overhead.
+Background indexing uses pthread_rwlock_t for concurrent readers.
+Thread pools avoid repeated pthread_create overhead.
+Background indexing uses pthread_rwlock_t for concurrent readers.
+Thread pools avoid repeated pthread_create overhead.
+Background indexing uses pthread_rwlock_t for concurrent readers.
+Thread pools avoid repeated pthread_create overhead.
+Background indexing uses pthread_rwlock_t for concurrent readers.
+Thread pools avoid repeated pthread_create overhead.
+Background indexing uses pthread_rwlock_t for concurrent readers.
+Thread pools avoid repeated pthread_create overhead.
+Background indexing uses pthread_rwlock_t for concurrent readers.
+Thread pools avoid repeated pthread_create overhead.
+Background indexing uses pthread_rwlock_t for concurrent readers.
+Thread pools avoid repeated pthread_create overhead.
+Background indexing uses pthread_rwlock_t for concurrent readers.
